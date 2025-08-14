@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="popup.css">
+    <title>Customer Type Selection</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Select Customer Type</h1>
+        <form id="customer-form">
+            <label>
+                <input type="radio" name="customerType" value="hotel" required>
+                Hotel
+            </label>
+            <label>
+                <input type="radio" name="customerType" value="local" required>
+                Local
+            </label>
+            <label>
+                <input type="radio" name="customerType" value="ship" required>
+                Ship
+            </label>
+            <button type="submit">Confirm Selection</button>
+        </form>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
